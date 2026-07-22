@@ -1,0 +1,3 @@
+Pipeline for model building
+Installation -> importing -> load_dataset -> visualise_dataset -> data_split -> model_selection ->
+training_data -> use_model -> predict -> test -> evaluate
